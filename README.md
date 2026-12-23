@@ -107,12 +107,9 @@ This repository contains:
 
 ---
 
+## 🎥 Streamlit Dashboard Demo
 
-## 🎥 Zippto Night Owl – Dashboard Demo
-
-<video src="./Video%20Project.mp4" controls width="100%">
-</video>
-[▶ Watch Zippto Night Owl Dashboard Demo](https://github.com/dharshini070-cloud/zippto-night-owl/blob/main/Video%20Project.mp4)
+[▶ Watch Zippto Night Owl – 5 Dashboard Recording](https://github.com/dharshinia070-cloud/zippto-night-owl/blob/main/Video%20Project.mp4)
 ---
 
 ## 💡 Business Recommendations

@@ -112,7 +112,7 @@ This repository contains:
 
 <video src="./Video%20Project.mp4" controls width="100%">
 </video>
-
+[▶ Watch Zippto Night Owl Dashboard Demo](https://github.com/dharshini070-cloud/zippto-night-owl/blob/main/Video%20Project.mp4)
 ---
 
 ## 💡 Business Recommendations
@@ -125,11 +125,10 @@ This repository contains:
 
 ---
 
+
 ## 📄 Project Report
 
-Detailed project report:
-
-"C:\Users\acer\Downloads\zippto_night_owl\docs\Zippto_Night_Owl_Report_Cleaned_v2.docx"
+[📥 Download Zippto Night Owl Full Report](docs/Zippto_Night_Owl_Report_Cleaned_v2.docx)
 
 ---
 

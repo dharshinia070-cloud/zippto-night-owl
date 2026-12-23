@@ -124,11 +124,9 @@ This repository contains:
 5. Monitor weekly experiment performance before scaling promotions.
 
 ---
-
-
 ## 📄 Project Report
 
-[📥 Download Zippto Night Owl Full Report](docs/Zippto_Night_Owl_Report_Cleaned_v2.docx)
+[📥 Download Zippto Night Owl – Full Project Report](https://github.com/dharshinia070-cloud/zippto-night-owl/blob/main/Zippto_Night_Owl_Report_Cleaned_v2.docx)
 
 ---
 

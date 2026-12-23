@@ -107,15 +107,11 @@ This repository contains:
 
 ---
 
-## 🎥 Dashboard Demo
 
-Watch the complete walkthrough of all 5 interactive Streamlit dashboards.
+## 🎥 Zippto Night Owl – Dashboard Demo
 
-[▶ Watch Zippto Night Owl Dashboard Demo](Video%20Project.mp4)
-
-## 🖼️ Dashboard Preview
-
-Screenshots of the five interactive dashboards will be added here.
+<video src="./Video%20Project.mp4" controls width="100%">
+</video>
 
 ---
 

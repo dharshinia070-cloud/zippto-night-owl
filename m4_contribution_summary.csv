@@ -1,0 +1,3 @@
+experiment_group,delivered_orders,net_revenue,rider_cost,packaging_cost,contribution_before_store_cost,delivered_store_cost,contribution_after_store_cost,assigned_users,contribution_before_store_cost_per_user,contribution_after_store_cost_per_delivered_order
+control,13589,1686803.2908,788162.0,95123.0,803518.2908,916952.0074217106,-113433.71662171058,20902,38.44217255764998,-8.347466084458796
+free_delivery,15754,1566398.658,913732.0,110278.0,542388.658,1060872.8705579718,-518484.21255797177,21098,25.708060384870606,-32.91127412453801

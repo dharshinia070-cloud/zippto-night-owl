@@ -280,12 +280,24 @@ st.markdown(
 # ----------------------------- DATA LOADING -----------------------------
 @st.cache_data
 def read_csv(filename):
-    path = DATA / filename
-    if not path.exists():
-        raise FileNotFoundError(f"Missing file: {path}")
-    return pd.read_csv(path)
-
 @st.cache_data
+def read_csv(filename):
+    path = DATA / filename
+
+    if path.exists():
+        return pd.read_csv(path)
+
+    compressed_path = DATA / (filename + ".gz")
+
+    if compressed_path.exists():
+        return pd.read_csv(compressed_path, compression="gzip")
+
+    root_path = Path(filename)
+
+    if root_path.exists():
+        return pd.read_csv(root_path)
+
+    raise FileNotFoundError(f"Missing file: {filename}")
 def load_data():
     orders = read_csv("m2_order_level.csv")
     cleaned = read_csv("cleaned_orders.csv")

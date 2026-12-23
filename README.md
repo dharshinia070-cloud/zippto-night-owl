@@ -1,68 +1,50 @@
+
 # 🌙 Zippto Night Owl
 ## Late-Night Delivery Profitability & Experiment Analysis
 
-### 📌 Project Overview
-Zippto Night Owl is a data analytics project focused on understanding the profitability of late-night food delivery operations.
-
-The project analyzes order behavior, revenue, delivery costs, store costs, city-level profitability, customer behavior, and a Free Delivery experiment to identify business opportunities and improve operational efficiency.
-
-**Business Objective:** To determine whether late-night delivery operations are profitable and whether Free Delivery promotions improve business performance.
+<p align="center">
+  <strong>Understanding the Economics of Night-Time Food Delivery</strong>
+</p>
 
 ---
 
-### 🎯 Key Objectives
-- Analyze Night vs Day delivery performance.
-- Evaluate city-wise contribution and profitability.
-- Understand customer ordering and repeat behavior.
-- Measure the impact of Free Delivery experiments.
-- Identify cost drivers affecting night operations.
-- Provide data-driven business recommendations.
+## 📌 Project Overview
+
+Zippto Night Owl is a Data Analytics project that investigates whether late-night food delivery operations are profitable.
+
+The project analyzes order performance, revenue, delivery costs, store costs, city-level profitability, customer behaviour, and Free Delivery experiments.
+
+**Business Objective:** Identify the reasons behind late-night losses and recommend data-driven improvements.
 
 ---
 
-### 🛠️ Tools & Technologies
+## 🎯 Key Objectives
+
+- Compare Night vs Day delivery performance.
+- Analyze city-wise profitability.
+- Understand customer repeat behaviour.
+- Evaluate Free Delivery experiment performance.
+- Identify major operational cost drivers.
+- Provide actionable business recommendations.
+
+---
+
+## 🛠️ Tools & Technologies
+
 - Python
 - Pandas
 - NumPy
 - Streamlit
 - Plotly
-- Data Analysis
 - Statistical Testing
 - Bootstrap Confidence Intervals
-- Power BI / Dashboard Visualization
+- Data Visualization
 
 ---
 
-### 📂 Project Structure
+## 📊 Key Business Findings
 
-```text
-zippto_night_owl/
-│
-├── data/
-│   ├── cleaned_orders.csv
-│   ├── customers.csv
-│   ├── stores.csv
-│   ├── riders.csv
-│   ├── experiment_assignment.csv
-│   ├── m2_night_day_summary.csv
-│   ├── m2_city_summary.csv
-│   ├── m4_experiment_summary.csv
-│   ├── m4_contribution_summary.csv
-│   └── m4_weekly_novelty.csv
-│
-├── app.py
-├── m2_analysis.py
-├── m4_experiment_analysis.py
-├── final_business_insights.py
-├── README.md
-└── requirements.txt
-```
-
----
-
-### 📊 Key Business Findings
-
-#### 1. Night vs Day Profitability
+### 1. Night vs Day Profitability
 
 | Metric | Day | Night |
 |---|---:|---:|
@@ -71,9 +53,9 @@ zippto_night_owl/
 | Contribution | ₹13.70M | -₹0.75M |
 | Contribution per Order | ₹94.88 | -₹25.62 |
 
-**Finding:** Night operations are currently loss-making after allocating store costs.
+**Insight:** Night operations are loss-making after allocating store costs.
 
-#### 2. City-wise Night Profitability
+### 2. City-wise Night Profitability
 
 | City | Night Contribution per Order |
 |---|---:|
@@ -82,21 +64,90 @@ zippto_night_owl/
 | Gurugram | -₹55.24 |
 | Hyderabad | -₹56.49 |
 
-**Finding:** Bengaluru and Mumbai show relatively better night contribution, while Gurugram and Hyderabad require operational improvement.
+**Insight:** Bengaluru and Mumbai perform relatively better, while Gurugram and Hyderabad need cost optimization.
 
-#### 3. Free Delivery Experiment
+### 3. Free Delivery Experiment
 
 | Metric | Control | Free Delivery |
 |---|---:|---:|
 | Assigned Users | 20,902 | 21,098 |
 | Conversion Rate | 21.18% | 21.53% |
-| Orders per Assigned User | 0.6501 | 0.7467 |
-| Contribution per Assigned User (before store cost) | ₹38.44 | ₹25.71 |
+| Contribution per Assigned User | ₹38.44 | ₹25.71 |
 
-**Finding:** Free Delivery increased delivered order frequency by 14.85%, but contribution per assigned user decreased by ₹12.73.
+**Insight:** Free Delivery increased order frequency, but contribution per assigned user decreased.
 
 Conversion improvement was not statistically significant (p-value = 0.3773).
 
-#### 4. Weekly Novelty Effect
+### 4. Weekly Novelty Effect
 
-Free Delivery order lift declined from +36.57% in the first
+The experiment analysis also examines how Free Delivery performance changes over time and whether the initial lift is sustained.
+
+---
+
+## 📁 Repository Contents
+
+This repository contains:
+
+- `README.md` – Project overview and findings.
+- `requirements.txt` – Python dependencies.
+- `m2_analysis.py` – Night vs Day and city profitability analysis.
+- `m4_experiment_analysis.py` – Experiment analysis.
+- `final_business_insights.py` – Final business insights.
+- `check_*.py` – Data quality and validation scripts.
+- `m2_city_summary.csv` – City-level summary.
+- `m2_night_day_summary.csv` – Night vs Day summary.
+- `m3_experiment_summary.csv` – Experiment summary.
+- `m4_contribution_summary.csv` – Contribution analysis.
+- `m4_experiment_summary.csv` – Experiment results.
+- `m4_weekly_novelty.csv` – Weekly experiment analysis.
+- `q12_experiment_results.csv` – Experiment results.
+- `q2_net_gmv_by_city.csv` – City-wise net GMV.
+- `Zippto_Night_Owl_Report_Cleaned_v2.docx` – Project report.
+
+---
+
+## 🖼️ Dashboard Preview
+
+Dashboard screenshots can be added here after the public dashboard is ready.
+
+<!-- Add screenshots here after uploading image files to the repository -->
+
+---
+
+## 💡 Business Recommendations
+
+1. Optimize night-time delivery costs.
+2. Review store allocation and operating expenses.
+3. Focus on improving profitability in Hyderabad and Gurugram.
+4. Evaluate Free Delivery promotions based on contribution, not order volume alone.
+5. Monitor weekly experiment performance before scaling promotions.
+
+---
+
+## 📄 Project Report
+
+Detailed project report:
+
+`Zippto_Night_Owl_Report_Cleaned_v2.docx`
+
+---
+
+## 🚀 Future Improvements
+
+- Publish an interactive Streamlit dashboard.
+- Add city-level operational monitoring.
+- Improve delivery cost optimization.
+- Track customer retention and repeat orders.
+- Monitor experiment performance over time.
+
+---
+
+## 👩‍💻 Author
+
+**Dharshini A**
+
+Data Analytics Project | Zippto Night Owl
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!

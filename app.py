@@ -280,8 +280,6 @@ st.markdown(
 # ----------------------------- DATA LOADING -----------------------------
 @st.cache_data
 def read_csv(filename):
-@st.cache_data
-def read_csv(filename):
     path = DATA / filename
 
     if path.exists():

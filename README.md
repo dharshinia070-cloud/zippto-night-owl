@@ -111,7 +111,7 @@ This repository contains:
 
 Dashboard screenshots can be added here after the public dashboard is ready.
 
-<!-- Add screenshots here after uploading image files to the repository -->
+"C:\Users\acer\Downloads\zippto_night_owl\Video Project.mp4"
 
 ---
 
@@ -129,7 +129,7 @@ Dashboard screenshots can be added here after the public dashboard is ready.
 
 Detailed project report:
 
-`Zippto_Night_Owl_Report_Cleaned_v2.docx`
+"C:\Users\acer\Downloads\zippto_night_owl\docs\Zippto_Night_Owl_Report_Cleaned_v2.docx"
 
 ---
 
